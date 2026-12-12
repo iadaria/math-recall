@@ -11,20 +11,40 @@
         "page_width": 816,
         "type": "grid"
     },
-    "last_accessed_page": 0,
-    "last_modified": "2026-11-07T16:35:06",
+    "last_accessed_page": 3,
+    "last_modified": "2026-11-23T19:03:04",
     "mode": "paged",
     "name": "доли",
     "notebook_id": "e5de56bb-4e33-4744-8dbf-b5a91ef15045",
-    "page_count": 1,
+    "page_count": 5,
     "page_metadata": {
+        "266f0c6f-3efb-4d3e-bd75-6700406cc62a": {
+            "height": 1056,
+            "width": 816
+        },
+        "69f52714-a91d-4739-986a-1cb9e2839301": {
+            "height": 1056,
+            "width": 816
+        },
         "9d504fb7-639a-4f64-8e01-2df9348f0dbf": {
+            "height": 1056,
+            "width": 816
+        },
+        "e1457ad4-50c6-461f-ae72-8ed724cec088": {
+            "height": 1056,
+            "width": 816
+        },
+        "edf765d6-17f3-4211-8356-b66884d79eb8": {
             "height": 1056,
             "width": 816
         }
     },
     "page_order": [
-        "9d504fb7-639a-4f64-8e01-2df9348f0dbf"
+        "9d504fb7-639a-4f64-8e01-2df9348f0dbf",
+        "edf765d6-17f3-4211-8356-b66884d79eb8",
+        "266f0c6f-3efb-4d3e-bd75-6700406cc62a",
+        "69f52714-a91d-4739-986a-1cb9e2839301",
+        "e1457ad4-50c6-461f-ae72-8ed724cec088"
     ],
     "pdf_path": ""
 }

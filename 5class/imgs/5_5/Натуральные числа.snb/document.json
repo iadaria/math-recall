@@ -1,0 +1,30 @@
+{
+    "author": "",
+    "bundle_format_version": 3,
+    "created": "2026-11-30T01:30:40",
+    "default_background": {
+        "color": "#ff2b2b2b",
+        "grid_color": "#404040",
+        "grid_spacing": 32,
+        "line_spacing": 32,
+        "page_height": 1056,
+        "page_width": 816,
+        "type": "grid"
+    },
+    "last_accessed_page": 0,
+    "last_modified": "2026-11-30T02:19:36",
+    "mode": "paged",
+    "name": "Натуральные числа",
+    "notebook_id": "c9bc2192-966b-434d-9d74-307899ccb8ed",
+    "page_count": 1,
+    "page_metadata": {
+        "f73c90ca-4341-407a-b1fa-ea8a637550ac": {
+            "height": 1056,
+            "width": 816
+        }
+    },
+    "page_order": [
+        "f73c90ca-4341-407a-b1fa-ea8a637550ac"
+    ],
+    "pdf_path": ""
+}
